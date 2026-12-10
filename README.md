@@ -1,5 +1,12 @@
 # CA-SSN Field Data Manager
 
+> [!CAUTION]
+> **Maintenance notice**
+>
+> The current version remains available for use. John Imperato is no longer providing updates or support for this version.
+>
+> John is developing a full rebuild of Field Data Manager. He plans to publish it in this repository when it’s ready.
+
 A Python desktop application for downloading, uploading, and managing wildlife image and audio data. Built for the California Sentinel Sites for Nature (CA-SSN) program — standardized biodiversity data collected with camera traps and acoustic recorders across California reserves and partner organizations.
 
 ![Version](https://img.shields.io/badge/version-4.0-blue)
